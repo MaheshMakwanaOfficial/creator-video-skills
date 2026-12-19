@@ -2,9 +2,9 @@
 
 **“My ticket was for tomorrow. Someone had already used it.”**
 
-[![Tomorrow’s Ticket. A twelve-second mystery in five shots. Watch the full trailer.](assets/ticket.svg)](assets/intro.mp4)
+[![Tomorrow’s Ticket. A twelve-second mystery in five shots. Download the full trailer.](assets/ticket.svg)](https://github.com/MaheshMakwanaOfficial/creator-video-skills/raw/refs/heads/main/assets/intro.mp4)
 
-**[▶ Watch the 22-second trailer](assets/intro.mp4)** &nbsp; · &nbsp; **[Download the full kit](https://github.com/MaheshMakwanaOfficial/creator-video-skills/archive/refs/heads/main.zip)** &nbsp; · &nbsp; [Pick a skill](#choose-a-skill) &nbsp; · &nbsp; [MIT license](LICENSE)
+**[↓ Get the 22-second trailer (MP4)](https://github.com/MaheshMakwanaOfficial/creator-video-skills/raw/refs/heads/main/assets/intro.mp4)** &nbsp; · &nbsp; **[Download the full kit](https://github.com/MaheshMakwanaOfficial/creator-video-skills/archive/refs/heads/main.zip)** &nbsp; · &nbsp; [Pick a skill](#choose-a-skill) &nbsp; · &nbsp; [MIT license](LICENSE)
 
 Five shots. One silent beat. A stranger in your seat.
 
