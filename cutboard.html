@@ -126,9 +126,10 @@ dialog select{display:block;width:100%;margin:10px 0}
 <dialog id="library">
 <div class="row"><h2>Directing skills</h2><button class="slim" onclick="this.closest('dialog').close()">Close</button></div>
 <label>Choose a prompt<select id="skill"></select></label>
+<label>Copy for<select id="assistant"><option value="chat">ChatGPT</option><option value="codex">Codex</option><option value="claude">Claude Code</option></select></label>
 <p id="prompt"></p>
 <div class="row"><button id="copy" class="accent">Copy prompt</button><a id="read" style="color:var(--coral)" target="_blank" rel="noopener">Read skill ↗</a></div>
-<section class="muted">Use the prompt with the matching skill in your assistant. Paste the returned rows into the Script tab.</section>
+<section class="muted" id="guide"></section>
 </dialog>
 <script>
 'use strict'
@@ -565,10 +566,14 @@ const skills=[
 skills.forEach(([label],i)=>$('skill').add(new Option(label,i)))
 $('skill').onchange=()=>{
   const [label,id,brief]=skills[+$('skill').value]
-  $('prompt').textContent='$'+id+' '+brief+'\n\nInclude a Cutboard block in English. Put one shot per line with exactly three fields separated by vertical bars. Use seconds | visible action | spoken caption. Write a dash for silence. Keep notes and citations outside the block.'
+  const mode=$('assistant').value
+  const prefix=mode==='chat'?'Act as a video director for '+label+'. Follow the '+id+' guide if attached. ': (mode==='claude'?'/':'$')+id+' '
+  $('prompt').textContent=prefix+brief+'\n\nInclude a Cutboard block in English without a header. Put one shot per line with exactly three fields separated by vertical bars. Use positive numeric seconds | visible action | spoken caption. Write a dash for silence. Keep notes and citations outside the block.'
+  $('guide').textContent=(mode==='chat'?'Paste this into ChatGPT. You can attach the matching SKILL.md for more detailed instructions.':'Install the matching skill in your project before using this prompt.')+' Choose New board and paste only the shot rows into Script.'
   $('read').href='skills/'+id+'/SKILL.md'
   $('copy').textContent='Copy prompt'
 }
+$('assistant').onchange=()=>$('skill').onchange()
 $('skills').onclick=()=>{pause();$('skill').onchange();$('library').showModal()}
 $('copy').onclick=async()=>{
   try{
@@ -639,6 +644,10 @@ $('video').onclick=()=>{
 }
 $('script').value=examples[2]
 refresh()
+if(location.hash==='#new'){
+  $('sample').value='3'
+  $('sample').dispatchEvent(new Event('change'))
+}
 projects.forEach((_,i)=>loadExample(i))
 </script>
 </body></html>

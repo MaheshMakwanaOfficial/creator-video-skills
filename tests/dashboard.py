@@ -41,6 +41,10 @@ with sync_playwright() as automation:
         assert path.parent.name in page.inner_text("#prompt")
         page.click("#copy")
         assert page.evaluate("window.testCopy") == page.text_content("#prompt")
+    for mode, prefix in [("claude", "/"), ("codex", "$"), ("chat", "Act as")]:
+        page.select_option("#assistant", mode)
+        page.click("#copy")
+        assert page.evaluate("window.testCopy").startswith(prefix)
     page.keyboard.press("Escape")
     page.get_by_label("Edit shot 2", exact=True).click()
     page.fill("#duration", "3.75")
@@ -80,6 +84,20 @@ with sync_playwright() as automation:
     for width in [375, 768, 1024, 1440]:
         page.set_viewport_size({"width": width, "height": 900})
         assert page.evaluate("document.body.scrollWidth <= innerWidth")
+    page.goto((ROOT / "index.html").as_uri())
+    page.click("#channels button:first-child")
+    page.evaluate("""() => Object.defineProperty(navigator, "clipboard", {
+        value: { writeText: async text => { window.testCopy = text } }
+    })""")
+    for mode, prefix in [("claude", "/pov-story"), ("codex", "$pov-story"), ("chat", "Act as")]:
+        page.select_option("#assistant", mode)
+        page.click("#copy")
+        assert page.evaluate("window.testCopy").startswith(prefix)
+    page.click("a[href='cutboard.html#new']")
+    assert page.input_value("#script") == ""
+    assert page.locator("#script").is_visible()
+    page.fill("#script", "2 | Doorway | Hello\n1 | Pause | -")
+    assert page.inner_text("#count") == "2 shots"
     browser.close()
     assert not errors, errors
     print("Cutboard playback, prompts, editing, exports, stills and responsive layout passed.")

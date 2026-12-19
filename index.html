@@ -18,7 +18,7 @@
 <div class="bar"><b>▶ &nbsp; The launch film</b><button id="sound">Sound on</button><button id="full">Expand ↗</button></div></div>
 </section>
 <section id="styles">
-<div class="heading"><h2>Style player</h2><span>12 video demos &nbsp; / &nbsp; 01–12</span></div>
+<div class="heading"><h2>Style player</h2><label>Copy for &nbsp;<select id="assistant"><option value="chat">ChatGPT</option><option value="codex">Codex</option><option value="claude">Claude Code</option></select></label></div>
 <div class="stage">
 <div class="monitor">
 <video id="demo" playsinline muted controls loop aria-label="Selected style example"></video>
@@ -26,6 +26,7 @@
 </div>
 <aside><div id="channels"></div><a id="skill" target="_blank" rel="noopener">Open this skill ↗</a></aside>
 </div>
+<div class="next"><div><b id="chosen"></b><p id="help"></p></div><a class="btn" href="cutboard.html#new">New board ↗</a></div>
 <div class="heading"><h2>All demos</h2><input id="search" type="search" aria-label="Find a style" placeholder="Search styles…"></div>
 <div class="row" id="filter"></div>
 <div id="cards"></div>
@@ -51,14 +52,23 @@ function select(i,play=true){
  demo.setAttribute('aria-label',title+' demo')
  $('brief').textContent=prompt
  $('skill').href='https://github.com/MaheshMakwanaOfficial/creator-video-skills/tree/main/skills/'+slug
- $('copy').textContent='Copy'
+ describePrompt()
  for(const [j,node] of Array.from($('channels').children).entries())node.setAttribute('aria-pressed',j===i)
  const box=$('channels'),item=box.children[i]
  box.scrollLeft=item.offsetLeft-(box.clientWidth-item.offsetWidth)/2;box.scrollTop=item.offsetTop-(box.clientHeight-item.offsetHeight)/2
  if(play){film.pause();demo.play().catch(()=>{})}
 }
+function describePrompt(){
+ const [slug,title]=catalog[active],mode=$('assistant').value
+ $('copy').textContent='Copy'
+ $('chosen').textContent=title+' · '+slug
+ $('help').textContent=(mode==='chat'?'Paste the prompt into ChatGPT. For the full directing guide, attach skills/'+slug+'/SKILL.md from the kit.':'Install '+slug+' in your project first. Paste the prompt into '+(mode==='claude'?'Claude Code':'Codex')+'.')+' Copy just the returned shot rows into a new board.'
+}
+$('assistant').onchange=describePrompt
 $('copy').onclick=async()=>{
- const [slug,,,p]=catalog[active],s='$'+slug+' '+p+' Include an English Cutboard block with one row per shot in the format seconds | direction | caption.'
+ const [slug,title,,p]=catalog[active],mode=$('assistant').value
+ const prefix=mode==='chat'?'Act as a video director for '+title+'. Follow the '+slug+' guide if attached. ': (mode==='claude'?'/':'$')+slug+' '
+ const s=prefix+p+' Use an original fictional example if no sources are supplied and label it as fictional outside the block. Include one English Cutboard block with no header. Each line must contain exactly three fields separated by | — duration in seconds as a positive number, visible action, spoken caption. Use - for silence. Leave notes outside the block.'
  try{await navigator.clipboard.writeText(s);$('copy').textContent='Copied!'}catch{window.prompt('Copy this prompt',s)}
 }
 const labels=['POV Finance','3D Shorts','IFNation','Goalfund','The Shelter Log','Archive in Minutes','Hero Studio','Case Timeline','Family Archive','Interview Edit','Court Brief','Theory Board']
