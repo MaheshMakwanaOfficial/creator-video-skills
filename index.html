@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#090c12">
+<title>Creator Video Skills · Mahesh Makwana</title>
+<meta name="description" content="Watch 12 short video demos, copy a directing prompt and edit a timed storyboard in Cutboard.">
+<link rel="stylesheet" href="studio.css">
+<header><a href="#top" class="brand"><span>▶</span> Creator Video Skills</a><nav><a href="#styles">Demos</a><a href="cutboard.html">Cutboard</a><a href="https://github.com/MaheshMakwanaOfficial/creator-video-skills">GitHub ↗</a></nav></header>
+<main id="top">
+<section class="hero">
+<div><small>MAHESH MAKWANA &nbsp; / &nbsp; OPEN SOURCE</small>
+<h1>One prompt. <br><em>12 ways</em> to <br>tell a story.</h1>
+<p>Pick a style, copy the prompt and build your shot list with Codex or Claude Code. Preview the timing in Cutboard.</p>
+<div class="row"><a class="primary" href="#styles">Explore 12 demos ↓</a><a class="btn" href="cutboard.html">Open editor ↗</a></div>
+</div>
+<div class="reel"><video id="film" poster="assets/showreel.webp" src="assets/showreel.mp4" playsinline muted autoplay loop controls aria-label="Creator Video Skills launch film"></video>
+<div class="bar"><b>▶ &nbsp; The launch film</b><button id="sound">Sound on</button><button id="full">Expand ↗</button></div></div>
+</section>
+<section id="styles">
+<div class="heading"><h2>Style player</h2><span>12 video demos &nbsp; / &nbsp; 01–12</span></div>
+<div class="stage">
+<div class="monitor">
+<video id="demo" playsinline muted controls loop aria-label="Selected style example"></video>
+<div class="prompt"><small>1 PROMPT</small><span id="brief"></span><button id="copy">Copy</button></div>
+</div>
+<aside><div id="channels"></div><a id="skill" target="_blank" rel="noopener">Open this skill ↗</a></aside>
+</div>
+<div class="heading"><h2>All demos</h2><input id="search" type="search" aria-label="Find a style" placeholder="Search styles…"></div>
+<div class="row" id="filter"></div>
+<div id="cards"></div>
+<p id="empty" hidden>No matching styles. Try another search.</p>
+</section>
+<footer><span>Mahesh Makwana · MIT</span><a href="https://github.com/MaheshMakwanaOfficial/creator-video-skills/archive/refs/heads/main.zip">Download the kit ↓</a></footer>
+</main>
+<script src="catalog.js"></script>
+<script>
+'use strict'
+const $=id=>document.getElementById(id)
+let category='All',active=0
+const film=$('film'),demo=$('demo'),reduce=matchMedia('(prefers-reduced-motion: reduce)').matches
+if(reduce){film.autoplay=false;film.pause()}
+$('sound').onclick=()=>{film.muted=!film.muted;if(!film.muted)film.play().catch(()=>{})}
+film.onvolumechange=()=>{$('sound').textContent=film.muted?'Sound on':'Mute'}
+$('full').onclick=()=>{if(film.requestFullscreen)film.requestFullscreen();else if(film.webkitEnterFullscreen)film.webkitEnterFullscreen()}
+function select(i,play=true){
+ active=i
+ const [slug,title,category,prompt]=catalog[i]
+ demo.poster='demos/'+slug+'.jpg'
+ demo.src='demos/'+slug+'.mp4'
+ demo.setAttribute('aria-label',title+' demo')
+ $('brief').textContent=prompt
+ $('skill').href='https://github.com/MaheshMakwanaOfficial/creator-video-skills/tree/main/skills/'+slug
+ $('copy').textContent='Copy'
+ for(const [j,node] of Array.from($('channels').children).entries())node.setAttribute('aria-pressed',j===i)
+ const box=$('channels'),item=box.children[i]
+ box.scrollLeft=item.offsetLeft-(box.clientWidth-item.offsetWidth)/2;box.scrollTop=item.offsetTop-(box.clientHeight-item.offsetHeight)/2
+ if(play){film.pause();demo.play().catch(()=>{})}
+}
+$('copy').onclick=async()=>{
+ const [slug,,,p]=catalog[active],s='$'+slug+' '+p+' Include an English Cutboard block with one row per shot in the format seconds | direction | caption.'
+ try{await navigator.clipboard.writeText(s);$('copy').textContent='Copied!'}catch{window.prompt('Copy this prompt',s)}
+}
+const labels=['POV Finance','3D Shorts','IFNation','Goalfund','The Shelter Log','Archive in Minutes','Hero Studio','Case Timeline','Family Archive','Interview Edit','Court Brief','Theory Board']
+for(const [i,[slug,title,category]] of catalog.entries()){
+ const b=document.createElement('button')
+ b.innerHTML='<img src="demos/'+slug+'.jpg" alt=""><span>'+labels[i]+'<small>'+category+'</small></span><i>▮▮▮</i>'
+ b.onclick=()=>select(i)
+ $('channels').append(b)
+ const card=document.createElement('button')
+ card.innerHTML='<img loading="lazy" src="demos/'+slug+'.jpg" alt=""><div><b>'+title+'</b><span>▶</span></div>'
+ card.onclick=()=>{select(i);$('styles').scrollIntoView({behavior:reduce?'auto':'smooth'})}
+ $('cards').append(card)
+}
+function filter(){
+ let n=0
+ catalog.forEach(([slug,title,cat,p],i)=>{
+  let match=(category==='All'||category===cat)&&[slug,title,cat,p].join(' ').toLowerCase().includes($('search').value.toLowerCase().trim())
+  $('cards').children[i].hidden=!match
+  if(match)n++
+ })
+ $('empty').hidden=n>0
+ for(const b of $('filter').children)b.setAttribute('aria-pressed',b.textContent===category)
+}
+for(const name of ['All','Fiction','Explainers','Documentary']){
+ let btn=document.createElement('button');btn.textContent=name;btn.onclick=()=>{category=name;filter()};$('filter').append(btn)
+}
+$('search').oninput=filter
+select(0,false);filter()
+demo.onplay=()=>film.pause()
+film.onplay=()=>demo.pause()
+</script></html>

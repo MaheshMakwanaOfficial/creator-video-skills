@@ -1,31 +1,27 @@
-# Creator Video Skills
+<h1 align="center">Creator Video Skills</h1>
 
-**“My ticket was for tomorrow. Someone had already used it.”**
+<p align="center"><strong>12 video styles. One prompt. Your next cut.</strong></p>
+<p align="center"><a href="#quick-start">Quick Start</a> · <a href="#install">Install</a> · <a href="#choose-a-skill">12 Skills</a> · <a href="#faq">FAQ</a> · <a href="https://github.com/MaheshMakwanaOfficial/creator-video-skills/issues">Community</a></p>
 
-[![Tomorrow’s Ticket. A twelve-second mystery in five shots. Download the full trailer.](assets/ticket.svg)](https://github.com/MaheshMakwanaOfficial/creator-video-skills/raw/refs/heads/main/assets/intro.mp4)
+<p align="center"><a href="https://maheshmakwanaofficial.github.io/creator-video-skills/"><strong>▶ Watch with sound &amp; try all 12 styles live ↗</strong></a></p>
 
-**[↓ Get the 22-second trailer (MP4)](https://github.com/MaheshMakwanaOfficial/creator-video-skills/raw/refs/heads/main/assets/intro.mp4)** &nbsp; · &nbsp; **[Download the full kit](https://github.com/MaheshMakwanaOfficial/creator-video-skills/archive/refs/heads/main.zip)** &nbsp; · &nbsp; [Pick a skill](#choose-a-skill) &nbsp; · &nbsp; [MIT license](LICENSE)
+[![Creator Video Skills showreel with real project clips, a style picker and sample prompts](assets/showreel.webp)](https://maheshmakwanaofficial.github.io/creator-video-skills/)
 
-Five shots. One silent beat. A stranger in your seat.
+A phone call from your future self. A cabin buried in snow. A boat lift that turns like a wheel.
 
-Build your own version with **12 directing skills** for Codex and Claude Code. Then use **Cutboard**, the included offline editor, to try a different ending, time the reveal and export a vertical caption video.
+These are excerpts from my video projects. Each one is paired with a **directing skill** you can use in Codex or Claude Code. Pick a scene, copy the prompt and try a new idea in the same format.
 
-## Change the ending in 30 seconds
+**[Explore the demos](https://maheshmakwanaofficial.github.io/creator-video-skills/#styles)** · [Open Cutboard](https://maheshmakwanaofficial.github.io/creator-video-skills/cutboard.html) · [Download the kit](https://github.com/MaheshMakwanaOfficial/creator-video-skills/archive/refs/heads/main.zip) · [Download the 40-second showreel](https://github.com/MaheshMakwanaOfficial/creator-video-skills/raw/refs/heads/main/assets/showreel.mp4)
 
-1. Download and unzip the kit. Open **[cutboard.html](cutboard.html)** in your browser. *Tomorrow’s Ticket* loads first.
-2. Press **Play**. On the last line, replace the caption with **“My seat was still warm.”** Change the shot direction to **“Close · An empty seat”**.
-3. Play it again. Try doubling the silence in shot 03. Which version makes the last line land?
+## Quick start
 
-![Cutboard showing Tomorrow’s Ticket and the five-shot sequence](assets/cutboard.png)
+1. Open the [style player](https://maheshmakwanaofficial.github.io/creator-video-skills/#styles). Select a project on the right and click **Copy**.
+2. [Install the matching skill](#install) and paste the prompt into your agent. Change the premise or the duration.
+3. Paste the resulting rows into **Cutboard → Script**. Play the sequence, adjust shot lengths and add your own stills.
 
-| Take it into your edit | What you get |
-| --- | --- |
-| **WebM** | A silent 720 × 1280 video of animated caption cards in supported browsers. Keep the tab visible while it records in real time. |
-| **SRT** | Timed subtitles that preserve silent gaps. |
-| **CSV** | A shot list with start and end times in milliseconds. |
-| **TXT** | An editable script. Paste it back into Cutboard to continue. |
+[![Cutboard with the storyboard, preview and timeline of Tomorrow’s Ticket](assets/editor.jpg)](https://maheshmakwanaofficial.github.io/creator-video-skills/cutboard.html)
 
-The trailer features custom illustrations, music and editing. Cutboard creates text-based video drafts. It runs offline without an account or API key. Your AI assistant may have its own costs.
+Want to try the editor first? Open *Tomorrow’s Ticket* and double the length of the silent third shot. Watch what that does to the reveal.
 
 ## Choose a skill
 
@@ -46,9 +42,9 @@ Each folder contains a standalone `SKILL.md`. Pick one and add “Include a Cutb
 | [Court Brief](skills/court-brief/SKILL.md) | Explain what changed in this order and what remains undecided. |
 | [Theory Board](skills/theory-board/SKILL.md) | Test two explanations for a missing clock in my sci-fi story. |
 
-![Creator Video Skills — lighthouse at dusk](assets/cover.svg)
 
-## Use with an agent
+
+## Install
 
 Copy the individual skill folders you want from `skills/` into your project. Keep each folder name and the `SKILL.md` inside it. If a folder already exists, compare the files before replacing it.
 
@@ -73,16 +69,22 @@ Paste only the rows into the editor. Use seconds, a visible action, and one capt
 
 More examples &nbsp; [Last Light · 16s](examples/last-light.txt) · [The Decoy · 12s](examples/football.txt) · [Tomorrow’s Ticket · 12s](examples/ticket.txt)
 
-## Before you publish
+## FAQ
 
-Read the captions against the actual recording. For documentary work, check quotes against the source, confirm rights to each asset and review identifying details. Keep citations and redaction notes alongside the board.
+**What can I export?**
+Cutboard exports silent WebM drafts in landscape, portrait or square on supported browsers. Keep the tab visible during recording. Download SRT captions, a CSV shot list or an editable TXT script. The TXT saves the words and timing. Keep a separate copy of imported images.
 
-## Contribute
+**Can I use this offline?**
+Unzip the kit and open `index.html` for the gallery or `cutboard.html` for the editor. If your browser blocks local artwork during export, the built-in illustrations take its place. For the original art, use the [hosted editor](https://maheshmakwanaofficial.github.io/creator-video-skills/cutboard.html) or import an image.
 
-Have a cut that works better? [Open an issue](https://github.com/MaheshMakwanaOfficial/creator-video-skills/issues) with a short public example, the skill name and the change you would make. Keep private footage and transcripts out of reports.
+**Does one prompt recreate the finished films?**
+The prompts produce a timed plan. The clips show where a finished production can go with animation, illustration, sound and editing. Cutboard lets you rehearse the timing before making that final cut. It requires no API key. Your agent may have its own costs.
 
-To check timing, exports and the bundled examples, run `node tests/cutboard.test.cjs` with Node.js 18 or newer. The editor itself needs only a browser.
+**How do I contribute?**
+[Share an example](https://github.com/MaheshMakwanaOfficial/creator-video-skills/issues) with the skill name, the result and one change you would make. Leave out private footage and personal data. Run `node tests/cutboard.test.cjs` to check timing and exports. The optional `tests/dashboard.py` suite uses Python and Playwright.
 
-If this helped you plan a video, **star the repository** so you can find it for your next edit.
+## Credits
 
-Built by [Mahesh Makwana](https://github.com/MaheshMakwanaOfficial) · [MIT](LICENSE)
+Created by [Mahesh Makwana](https://github.com/MaheshMakwanaOfficial). The original project excerpts illustrate the skills. The family album scene comes from an illustrated history production. Historical and legal clips are editing examples. Check original records before relying on their contents.
+
+[MIT](LICENSE) covers the code, skill instructions and new written examples. The existing video excerpts and source productions retain their respective rights. The editor includes GPT-generated illustrations.
