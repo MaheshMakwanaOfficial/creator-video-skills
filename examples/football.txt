@@ -1,0 +1,6 @@
+2 | Freeze · Top down, attack to the right | Who opened the lane?
+2 | Zoom · Circle the runner in blue | Follow the runner.
+2.5 | Track · Runner moves toward the wing | He takes the defender wide.
+1.5 | Hold · Mark the gap in yellow | -
+2 | Replay · Ball travels through the gap | One pass beats the line.
+2 | Freeze · Highlight the runner again | He never touched the ball.

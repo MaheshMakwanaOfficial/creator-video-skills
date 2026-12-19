@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 400" width="1200" height="400" font-family="Arial, Helvetica, sans-serif" font-weight="700">
+<title>Tomorrow’s Ticket — a five-shot mystery by Mahesh Makwana</title>
+<defs>
+<linearGradient id="night" x2="0.2" y2="1"><stop stop-color="#071523"/><stop offset="1" stop-color="#225061"/></linearGradient>
+<linearGradient id="glass" x2=".3" y2="1"><stop stop-color="#ff7942"/><stop offset="1" stop-color="#ffe8a1"/></linearGradient>
+<linearGradient id="paper" x2="1" y2=".3"><stop stop-color="#86f0e0"/><stop offset="1" stop-color="#4db4d2"/></linearGradient>
+<pattern id="rail" width="80" height="65" patternUnits="userSpaceOnUse"><path stroke="#397084" d="M0 0H80V65" fill="none"/></pattern>
+<pattern id="code" width="15" height="40" patternUnits="userSpaceOnUse"><path fill="#103248" d="M1 0h2v40H1zm4 0h5v40H5zm8 0h1v40h-1z"/></pattern>
+<pattern id="rain" width="71" height="73" patternUnits="userSpaceOnUse"><path stroke="#a5e8f1" stroke-width="1.5" d="M4 3l-4 11m30 21-7 20m40-44-4 9"/></pattern>
+<g id="ticket">
+<rect width="425" height="212" fill="url(#paper)" rx="15"/>
+<path d="M0 56H425M313 0V212" stroke="#103248" stroke-width="2" stroke-dasharray="5 5"/>
+<g fill="#0d2637" font-weight="700">
+<text x="24" y="37" font-size="20" letter-spacing="4">NIGHT EXPRESS</text>
+<text x="25" y="99" font-size="19">PLATFORM 09</text>
+<text x="22" y="154" font-size="42" letter-spacing="-1">TOMORROW</text>
+<text x="25" y="188" font-size="17" letter-spacing="5">23:59  /  ONE WAY</text>
+<text x="334" y="39" font-size="26">A 07</text>
+<rect x="0" y="0" width="119" height="61" fill="url(#code)" transform="translate(404 70) rotate(90) scale(1 1.35)"/>
+</g></g>
+<g id="window">
+<rect x="-166" y="-135" width="332" height="270" rx="37" fill="#0b1e29" stroke="#417889" stroke-width="6"/>
+<rect x="-154" y="-123" width="308" height="246" rx="28" fill="url(#glass)"/>
+<path d="M-154-50h308M-152-40h308" stroke="#b45a39" stroke-width="3"/>
+<path d="M-130 123v-51q0-22 22-22h22q22 0 22 22v51M86 123V85q0-25 25-25h41v63" fill="#9a4c35"/>
+</g>
+<g id="figure">
+<path d="M-84 123Q-76 36-28 28l1-21h54l1 21q46 8 55 95" fill="#0c1e2b"/>
+<path d="M-36-23q0-40 36-40t36 40q0 45-36 45t-36-45" fill="#102535"/>
+<path d="M-39-38q-1-45 38-45t39 45" fill="#ef4734"/>
+<rect x="-42" y="-46" width="83" height="16" rx="6" fill="#ff6846"/>
+<path d="M-45 29q43 22 84-2l6 15q-45 26-94 0z" fill="#e84930"/>
+<g id="wave" fill="#102535"><path d="M53 78 91 42 81 4l21-8 18 56-44 50z"/>
+<rect x="77" y="-33" width="28" height="45" rx="12"/>
+<path stroke="#102535" stroke-width="6" stroke-linecap="round" d="M80-21l-5-23m11 23-2-31m9 31 1-31m6 32 4-24M82-5 66-23"/></g></g>
+</defs>
+<style>@media(prefers-reduced-motion:no-preference){#rail{animation:roll 12s linear infinite}@keyframes roll{from{transform:scaleX(0)}to{transform:scaleX(1)}}#wave{transform-origin:92px 48px;animation:waving 1s ease-in-out infinite alternate}@keyframes waving{to{transform:rotate(14deg)}}#s0{animation:show0 12s linear infinite}@keyframes show0{0.000%,16.657%{opacity:1} 16.667%,100%{opacity:0}}#s1{animation:show1 12s linear infinite}@keyframes show1{0%,16.657%{opacity:0} 16.667%,37.490%{opacity:1} 37.500%{opacity:0}}#s2{animation:show2 12s linear infinite}@keyframes show2{0%,37.490%{opacity:0} 37.500%,49.990%{opacity:1} 50.000%{opacity:0}}#s3{animation:show3 12s linear infinite}@keyframes show3{0%,49.990%{opacity:0} 50.000%,74.990%{opacity:1} 75.000%{opacity:0}}#s4{animation:show4 12s linear infinite}@keyframes show4{0%,74.990%{opacity:0} 75.000%,99.990%{opacity:1} 100.000%{opacity:0}}}</style>
+<rect width="1200" height="400" fill="url(#night)"/><rect width="1200" height="400" fill="url(#rail)" opacity=".45"/>
+<g id="s0" opacity="1">
+<use xlink:href="#ticket" transform="translate(702 99) rotate(8 212 106)"/>
+<rect x="0" y="0" width="593" height="400" fill="#0b1a26"/>
+<text x="50" y="81" font-size="18" letter-spacing="3" fill="#92cfda">TOMORROW’S TICKET</text>
+<text x="49" y="182" font-size="60" letter-spacing="-2" fill="#fff0d6">My ticket was</text>
+<text x="49" y="249" font-size="60" letter-spacing="-2" fill="#ffab69">for tomorrow.</text>
+<text x="50" y="340" font-size="17" letter-spacing="3" fill="#92cfda">SHOT 01   /   05    +    2 SEC</text>
+</g><g id="s1" opacity="0">
+<g transform="translate(638 75) rotate(-9 212 106) scale(1.32)"><use xlink:href="#ticket"/><circle cx="233" cy="132" r="23" fill="#0a1b27" stroke="#d2f9ee" stroke-width="3"/></g>
+<rect x="0" y="0" width="593" height="400" fill="#0b1a26"/>
+<text x="50" y="81" font-size="18" letter-spacing="3" fill="#92cfda">TOMORROW’S TICKET</text>
+<text x="49" y="182" font-size="60" letter-spacing="-2" fill="#fff0d6">Someone had</text>
+<text x="49" y="249" font-size="60" letter-spacing="-2" fill="#ffab69">already used it.</text>
+<text x="50" y="340" font-size="17" letter-spacing="3" fill="#92cfda">SHOT 02   /   05    +    2.5 SEC</text>
+</g><g id="s2" opacity="0">
+<g transform="translate(902 204)"><circle r="120" fill="#f8e6c5" stroke="#0c1e2b" stroke-width="12"/><path d="M0-94v-13" stroke="#142b36" stroke-width="6" transform="rotate(0)"/><path d="M0-94v-13" stroke="#142b36" stroke-width="6" transform="rotate(30)"/><path d="M0-94v-13" stroke="#142b36" stroke-width="6" transform="rotate(60)"/><path d="M0-94v-13" stroke="#142b36" stroke-width="6" transform="rotate(90)"/><path d="M0-94v-13" stroke="#142b36" stroke-width="6" transform="rotate(120)"/><path d="M0-94v-13" stroke="#142b36" stroke-width="6" transform="rotate(150)"/><path d="M0-94v-13" stroke="#142b36" stroke-width="6" transform="rotate(180)"/><path d="M0-94v-13" stroke="#142b36" stroke-width="6" transform="rotate(210)"/><path d="M0-94v-13" stroke="#142b36" stroke-width="6" transform="rotate(240)"/><path d="M0-94v-13" stroke="#142b36" stroke-width="6" transform="rotate(270)"/><path d="M0-94v-13" stroke="#142b36" stroke-width="6" transform="rotate(300)"/><path d="M0-94v-13" stroke="#142b36" stroke-width="6" transform="rotate(330)"/><path d="M0-68V0L-10-89" stroke="#112839" stroke-width="8" fill="none"/><circle r="9" fill="#e54832"/></g>
+<rect x="0" y="0" width="593" height="400" fill="#0b1a26"/>
+<text x="50" y="81" font-size="18" letter-spacing="3" fill="#92cfda">TOMORROW’S TICKET</text>
+<text x="49" y="182" font-size="60" letter-spacing="-2" fill="#fff0d6"></text>
+<text x="49" y="249" font-size="60" letter-spacing="-2" fill="#ffab69"></text>
+<text x="50" y="340" font-size="17" letter-spacing="3" fill="#92cfda">SHOT 03   /   05    +    1.5 SEC</text>
+</g><g id="s3" opacity="0">
+<g transform="translate(924 203)"><use xlink:href="#window"/><g transform="translate(-385)"><use xlink:href="#window"/></g><use xlink:href="#figure"/><path fill="#fff" opacity=".24" d="M-93-120h109l-93 240h-72zM70-120h24L0 120h-24z"/></g>
+<rect x="0" y="0" width="593" height="400" fill="#0b1a26"/>
+<text x="50" y="81" font-size="18" letter-spacing="3" fill="#92cfda">TOMORROW’S TICKET</text>
+<text x="49" y="182" font-size="60" letter-spacing="-2" fill="#fff0d6">I looked through</text>
+<text x="49" y="249" font-size="60" letter-spacing="-2" fill="#ffab69">the train window.</text>
+<text x="50" y="340" font-size="17" letter-spacing="3" fill="#92cfda">SHOT 04   /   05    +    3 SEC</text>
+</g><g id="s4" opacity="0">
+<g transform="translate(903 222) scale(1.55)"><use xlink:href="#window"/><use xlink:href="#figure"/></g>
+<rect x="0" y="0" width="593" height="400" fill="#0b1a26"/>
+<text x="50" y="81" font-size="18" letter-spacing="3" fill="#92cfda">TOMORROW’S TICKET</text>
+<text x="49" y="182" font-size="60" letter-spacing="-2" fill="#fff0d6">I was already</text>
+<text x="49" y="249" font-size="60" letter-spacing="-2" fill="#ffab69">on board.</text>
+<text x="50" y="340" font-size="17" letter-spacing="3" fill="#92cfda">SHOT 05   /   05    +    3 SEC</text>
+</g>
+<rect x="593" width="607" height="400" fill="url(#rain)" opacity=".22"/>
+<rect id="rail" y="394" width="1200" height="6" fill="#ff9152"/>
+</svg>

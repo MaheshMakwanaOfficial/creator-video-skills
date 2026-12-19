@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title">
+<title id="title">Creator Video Skills — 12 agent skills  +  Cutboard editor</title>
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0.15" y2="1"><stop stop-color="#071924"/><stop offset=".64" stop-color="#174858"/><stop offset="1" stop-color="#ee9862"/></linearGradient>
+<linearGradient id="shade"><stop stop-color="#071822"/><stop offset=".35" stop-color="#071822" stop-opacity=".96"/><stop offset=".7" stop-color="#071822" stop-opacity="0"/></linearGradient>
+<linearGradient id="beam"><stop stop-color="#ffda84" stop-opacity="0"/><stop offset="1" stop-color="#ffe9a0" stop-opacity=".8"/></linearGradient>
+<linearGradient id="sea" x2="0" y2="1"><stop stop-color="#286579"/><stop offset="1" stop-color="#0a2636"/></linearGradient>
+<radialGradient id="glow"><stop stop-color="#ffe491" stop-opacity=".8"/><stop offset="1" stop-color="#ffa44c" stop-opacity="0"/></radialGradient>
+<style>
+@keyframes beamMove {0%,100%{transform:rotate(0deg)}50%{transform:rotate(12deg)}}
+@keyframes bob {0%,100%{transform:translateY(0px)}50%{transform:translateY(4px)}}
+@media(prefers-reduced-motion:no-preference){#light{animation:beamMove 8s ease-in-out infinite;transform-origin:976px 103px}#boat{animation:bob 4s ease-in-out infinite}}
+</style>
+</defs>
+<rect width="1200" height="360" fill="url(#sky)"/>
+<g fill="#fff6ce"><circle cx="1165" cy="18" r="1" opacity="0.8"/><circle cx="1171" cy="13" r="0.8" opacity="0.8"/><circle cx="1083" cy="81" r="1.5" opacity="0.4"/><circle cx="615" cy="143" r="1" opacity="0.8"/><circle cx="657" cy="73" r="1.5" opacity="0.8"/><circle cx="625" cy="117" r="0.8" opacity="0.95"/><circle cx="943" cy="107" r="1" opacity="0.8"/><circle cx="848" cy="126" r="0.8" opacity="0.95"/><circle cx="890" cy="179" r="1" opacity="0.4"/><circle cx="1047" cy="206" r="0.8" opacity="0.8"/><circle cx="964" cy="21" r="1.5" opacity="0.4"/><circle cx="821" cy="44" r="0.8" opacity="0.8"/><circle cx="1129" cy="103" r="0.8" opacity="0.8"/><circle cx="1142" cy="125" r="1" opacity="0.8"/><circle cx="646" cy="177" r="1.5" opacity="0.8"/><circle cx="1093" cy="50" r="0.8" opacity="0.8"/><circle cx="824" cy="19" r="0.8" opacity="0.8"/><circle cx="888" cy="165" r="1.5" opacity="0.4"/><circle cx="1126" cy="30" r="0.8" opacity="0.8"/><circle cx="1160" cy="105" r="1.5" opacity="0.4"/><circle cx="695" cy="207" r="0.8" opacity="0.8"/><circle cx="750" cy="58" r="1" opacity="0.8"/><circle cx="1004" cy="124" r="0.8" opacity="0.95"/><circle cx="861" cy="46" r="1.5" opacity="0.95"/><circle cx="762" cy="40" r="1" opacity="0.8"/><circle cx="889" cy="52" r="1.5" opacity="0.95"/><circle cx="758" cy="55" r="1" opacity="0.8"/><circle cx="915" cy="121" r="0.8" opacity="0.4"/><circle cx="1137" cy="192" r="0.8" opacity="0.8"/><circle cx="907" cy="72" r="0.8" opacity="0.8"/><circle cx="1038" cy="113" r="1.5" opacity="0.4"/><circle cx="979" cy="136" r="1.5" opacity="0.4"/><circle cx="1117" cy="79" r="1.5" opacity="0.8"/><circle cx="1196" cy="137" r="0.8" opacity="0.4"/><circle cx="1081" cy="182" r="1" opacity="0.8"/><circle cx="719" cy="117" r="1.5" opacity="0.95"/><circle cx="937" cy="147" r="1" opacity="0.8"/><circle cx="749" cy="153" r="1" opacity="0.4"/><circle cx="1005" cy="19" r="0.8" opacity="0.8"/><circle cx="1128" cy="26" r="0.8" opacity="0.8"/><circle cx="674" cy="48" r="0.8" opacity="0.95"/><circle cx="1044" cy="134" r="0.8" opacity="0.8"/><circle cx="1026" cy="138" r="1" opacity="0.8"/><circle cx="845" cy="188" r="1" opacity="0.8"/><circle cx="916" cy="176" r="1.5" opacity="0.95"/><circle cx="737" cy="199" r="0.8" opacity="0.8"/><circle cx="613" cy="185" r="0.8" opacity="0.95"/><circle cx="1182" cy="157" r="1.5" opacity="0.8"/><circle cx="605" cy="39" r="1" opacity="0.8"/><circle cx="832" cy="193" r="1" opacity="0.4"/><circle cx="627" cy="162" r="1.5" opacity="0.4"/><circle cx="872" cy="51" r="1.5" opacity="0.8"/><circle cx="724" cy="102" r="1.5" opacity="0.8"/><circle cx="776" cy="99" r="0.8" opacity="0.4"/><circle cx="1185" cy="59" r="1" opacity="0.4"/><circle cx="678" cy="185" r="1" opacity="0.8"/><circle cx="1114" cy="194" r="1" opacity="0.8"/><circle cx="1148" cy="63" r="1" opacity="0.95"/><circle cx="953" cy="39" r="1.5" opacity="0.95"/><circle cx="587" cy="63" r="1" opacity="0.95"/><circle cx="998" cy="107" r="1.5" opacity="0.4"/><circle cx="651" cy="207" r="1" opacity="0.4"/><circle cx="636" cy="99" r="1" opacity="0.8"/><circle cx="1047" cy="118" r="0.8" opacity="0.95"/></g>
+<circle cx="821" cy="99" r="48" fill="#ffb467"/>
+<path fill="#ffce8a" opacity=".45" d="M612 122h224l-25 3H625zm145-12h145l-31 2H743zm114 43h283l-27 3H840z"/>
+<path fill="#315966" d="m545 252 100-65 33 15 29-10 52 38 39-15 110 55H545z"/>
+<path fill="#1b404f" d="m570 239 67-17 77 27 39-9 49 24 88-18 36 22 94-20 63-42 42 10 75-63v136H570z"/>
+<rect y="268" width="1200" height="92" fill="url(#sea)"/>
+<g stroke="#6ca6a5" stroke-width="1.5" opacity=".6"><path d="M903 336h24" /><path d="M1132 340h38" /><path d="M883 328h34" /><path d="M963 321h23" /><path d="M1108 334h36" /><path d="M1105 287h40" /><path d="M989 328h16" /><path d="M1039 349h10" /><path d="M927 279h43" /><path d="M949 318h10" /><path d="M1020 355h29" /><path d="M903 354h17" /><path d="M860 298h25" /><path d="M711 348h9" /><path d="M839 349h10" /><path d="M1045 301h42" /><path d="M1199 333h43" /><path d="M630 327h18" /><path d="M961 350h18" /><path d="M1149 349h26" /><path d="M662 351h9" /><path d="M651 349h29" /><path d="M1020 318h44" /><path d="M789 297h13" /><path d="M967 298h7" /><path d="M1163 342h28" /><path d="M704 327h34" /><path d="M970 284h15" /><path d="M1069 337h45" /><path d="M1076 333h44" /><path d="M793 322h33" /><path d="M965 348h38" /><path d="M1083 326h18" /><path d="M713 332h47" /><path d="M770 282h17" /><path d="M808 349h33" /><path d="M982 348h30" /><path d="M665 354h9" /><path d="M783 316h20" /><path d="M664 351h17" /><path d="M716 358h42" /><path d="M983 300h25" /><path d="M657 327h44" /><path d="M1053 286h28" /><path d="M813 339h16" /><path d="M786 328h35" /><path d="M950 281h17" /><path d="M794 351h32" /><path d="M770 342h47" /><path d="M1015 289h31" /><path d="M735 307h12" /><path d="M1046 358h25" /><path d="M910 345h47" /></g>
+<path d="M790 271h77m-60 5h38m-49 4h54m-37 7h30m-35 4h21m-30 6h48m-28 7h20m-32 10h13" stroke="#ffba6a" stroke-width="2" fill="none"/>
+<g id="light"><path d="M976 102 471 119v156l505-169z" fill="url(#beam)"/></g>
+<circle cx="976" cy="103" r="73" fill="url(#glow)"/>
+<path d="M976 60v26" stroke="#071822" stroke-width="3"/>
+<path fill="#0b2330" d="M949 94 976 76l27 18zM952 94h48v22h-48zM944 115h64v7h-64z"/>
+<path fill="#fff4bb" d="M957 95h10v18h-10zm13 0h13v18h-13zm16 0h8v18h-8z"/>
+<path fill="#ffe8ba" d="M957 122h38l14 121h-67z"/>
+<path fill="#f26645" d="M954 145h44l3 24h-50zm-6 48h56l3 26h-62z"/>
+<path fill="#0a2533" opacity=".5" d="M980 122h15l14 121h-25z"/>
+<path d="M968 133v8m-3 37v9m-3 37v12" stroke="#0a2432" stroke-width="6"/>
+<path fill="#102532" d="M898 245v-24l22-16 23 16v24z"/><path d="M910 223h10v10h-10z" fill="#ffc16b"/>
+<path fill="#091b26" d="m841 293 33-20 12-31 40-8 69 2 24-16 46 6 71-32 64-21v187H925l25-19 4-21-36-21z"/>
+<path fill="#183744" d="m898 252 51-7 19 5-47 5-33 24zm82 19 43-37 37 4-27 3zm69 19 27-41 84-34-61 39z"/>
+<g id="boat"><path d="M692 285h64l-13 12h-40z" fill="#071822"/><path d="M722 281v-55l-24 55z" fill="#ffe2aa"/><path d="M726 240v41h25z" fill="#fb754f"/></g>
+<rect width="1200" height="360" fill="url(#shade)"/>
+<g font-family="Arial,Helvetica,sans-serif" font-weight="700">
+<path fill="#ff8b53" d="M56 43v17l15-8.5z"/>
+<text x="82" y="57" font-size="16" fill="#ffbb79" letter-spacing="3">MAHESH MAKWANA     /     VOL. 01</text>
+<g font-size="87" letter-spacing="-3" fill="#fff4db"><text x="50" y="154">Creator</text><text x="50" y="235">Video Skills</text></g>
+<text x="55" y="302" font-size="26" fill="#a9d7d9" font-weight="400">12 agent skills  +  Cutboard editor</text>
+</g></svg>
